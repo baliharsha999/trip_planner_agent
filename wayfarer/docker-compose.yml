@@ -1,0 +1,10 @@
+# Day 13 Deliverable: One-command local run with secrets passed via environment variables.
+services:
+  wayfarer:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data

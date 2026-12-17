@@ -1,0 +1,8 @@
+# Day 11 Deliverable: 12 test trips with expected constraints.
+# Categories to cover:
+# 1. Easy cases (standard multi-day city trips)
+# 2. Tight budgets
+# 3. Rainy destinations (must avoid outdoor items on rainy days)
+# 4. Conflicting preferences (e.g., love crowds vs quiet temples)
+# 5. Simulated tool outage (e.g., weather-mcp offline / timeout)
+scenarios: []

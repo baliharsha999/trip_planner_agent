@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "python",
+      "args": ["-m", "servers.weather_mcp.server"],
+      "transport": "stdio",
+      "read_only": true
+    },
+    "places": {
+      "command": "python",
+      "args": ["-m", "servers.places_mcp.server"],
+      "transport": "stdio",
+      "read_only": true
+    },
+    "currency": {
+      "command": "python",
+      "args": ["-m", "servers.currency_mcp.server"],
+      "transport": "stdio",
+      "read_only": true
+    },
+    "trip_store": {
+      "command": "python",
+      "args": ["-m", "servers.trip_store_mcp.server"],
+      "transport": "stdio",
+      "read_only": false
+    }
+  }
+}
